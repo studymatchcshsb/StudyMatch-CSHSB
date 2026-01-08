@@ -1,0 +1,70 @@
+{
+  "students": [
+    {
+      "lrn": "000000000000",
+      "firstName": "Studymatch",
+      "surname": "Cshsb",
+      "used": false
+    },
+    {
+      "lrn": "111111111111",
+      "firstName": "Study",
+      "surname": "Match",
+      "used": false
+    },
+    {
+      "lrn": "112938150044",
+      "firstName": "Reann",
+      "surname": "Iya",
+      "used": false
+    },
+    {
+      "lrn": "112431150012",
+      "firstName": "Kathleen",
+      "surname": "Largo",
+      "used": false
+    },
+    {
+      "lrn": "403729150395",
+      "firstName": "Gaea",
+      "surname": "Ojeda",
+      "used": false
+    },
+    {
+      "lrn": "403729150053",
+      "firstName": "Keisha",
+      "surname": "Bañadera",
+      "used": false
+    },
+    {
+      "lrn": "112932150367",
+      "firstName": "Rich",
+      "surname": "Guevara",
+      "used": false
+    },
+    {
+      "lrn": "433568150065",
+      "firstName": "Lenard",
+      "surname": "Lambino",
+      "used": false
+    },
+    {
+      "lrn": "112938150013",
+      "firstName": "Juan",
+      "surname": "Serrano",
+      "used": false
+    },
+    {
+      "lrn": "112935150047",
+      "firstName": "Antonio",
+      "surname": "Flores",
+      "used": false
+    },
+    {
+      "lrn": "433568150051",
+      "firstName": "Leanne",
+      "surname": "Lomaad",
+      "used": false
+    }
+  ]
+}
